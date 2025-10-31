@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hasan\\Desktop\\OOP tasks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|c:\\users\\hasan\\desktop\\oop tasks\\oop tasks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|solutionrelative:oop tasks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|c:\\users\\hasan\\desktop\\oop tasks\\oop tasks\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|solutionrelative:oop tasks\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|c:\\users\\hasan\\desktop\\oop tasks\\oop tasks\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|solutionrelative:oop tasks\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|c:\\users\\hasan\\desktop\\oop tasks\\oop tasks\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6AA99C9-71E9-4C68-AD77-8004A6EB99F9}|OOP tasks\\OOP tasks.csproj|solutionrelative:oop tasks\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\Calculation.cs",
+              "RelativeDocumentMoniker": "OOP tasks\\Calculation.cs",
+              "ToolTip": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\Calculation.cs",
+              "RelativeToolTip": "OOP tasks\\Calculation.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:10:50.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\User.cs",
+              "RelativeDocumentMoniker": "OOP tasks\\User.cs",
+              "ToolTip": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\User.cs",
+              "RelativeToolTip": "OOP tasks\\User.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwDAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:07:46.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\Doctor.cs",
+              "RelativeDocumentMoniker": "OOP tasks\\Doctor.cs",
+              "ToolTip": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\Doctor.cs",
+              "RelativeToolTip": "OOP tasks\\Doctor.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:41:38.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\Program.cs",
+              "RelativeDocumentMoniker": "OOP tasks\\Program.cs",
+              "ToolTip": "C:\\Users\\hasan\\Desktop\\OOP tasks\\OOP tasks\\Program.cs",
+              "RelativeToolTip": "OOP tasks\\Program.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAiwIgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:18:23.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
